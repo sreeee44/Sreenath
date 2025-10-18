@@ -1,0 +1,174 @@
+import React from "react";
+
+// Sreenath M D | MBA Finance - Finance Consultant // Single-file React component (default export) // Tailwind CSS classes are used. To preview this component: // 1) Create a React app (Vite or CRA) with Tailwind configured. // 2) Save this file as App.jsx and replace the sample image paths. // 3) Place your photo at /public/assets/sreenath.jpg or update the path below.
+
+export default function App() { const email = "sreenathmd45@gmail.com"; const linkedin = "https://www.linkedin.com/in/sreenath-m-d-a9a843198"; const whatsapp = "https://wa.me/918592034528";
+
+const handleContactSubmit = (e) => { e.preventDefault(); const form = e.target; const name = encodeURIComponent(form.name.value); const message = encodeURIComponent(form.message.value); const subject = encodeURIComponent(Website inquiry from ${form.name.value}); // Use mailto to open user's email client with prefilled email window.location.href = mailto:${email}?subject=${subject}&body=Name:%20${name}%0D%0A%0D%0AMessage:%20${message}; };
+
+return ( <div className="min-h-screen bg-gray-50 text-gray-800 antialiased"> <header className="bg-white shadow"> <div className="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between"> <div className="flex items-center gap-3"> <div className="w-12 h-12 rounded-full bg-gradient-to-br from-sky-600 to-indigo-600 flex items-center justify-center text-white font-bold">SM</div> <div> <h1 className="text-lg font-semibold">Sreenath M D</h1> <p className="text-sm text-gray-500">MBA Finance — Finance Consultant</p> </div> </div> <nav className="hidden md:flex gap-6 text-sm"> <a href="#home" className="hover:text-sky-600">Home</a> <a href="#about" className="hover:text-sky-600">About</a> <a href="#services" className="hover:text-sky-600">Services</a> <a href="#testimonials" className="hover:text-sky-600">Testimonials</a> <a href="#contact" className="hover:text-sky-600">Contact</a> </nav> <div className="flex items-center gap-3"> <a href={linkedin} target="_blank" rel="noreferrer" className="text-sm underline">LinkedIn</a> <a href={whatsapp} target="_blank" rel="noreferrer" className="text-sm bg-green-600 text-white px-3 py-1 rounded">WhatsApp</a> </div> </div> </header>
+
+<main className="max-w-6xl mx-auto px-6 py-12">
+    {/* HERO */}
+    <section id="home" className="grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 className="text-4xl md:text-5xl font-extrabold leading-tight">Trusted finance consulting for small businesses & professionals</h2>
+        <p className="mt-4 text-lg text-gray-600">I help businesses and individuals streamline tax compliance, strengthen audit readiness, and optimise financial performance — so you can focus on growth while staying compliant.</p>
+
+        <ul className="mt-6 space-y-3 text-gray-700">
+          <li>• Practical tax planning & compliance</li>
+          <li>• Audit preparation & support</li>
+          <li>• Financial analysis, forecasting & reporting</li>
+        </ul>
+
+        <div className="mt-8 flex gap-4">
+          <a href="#contact" className="inline-block bg-sky-600 text-white px-6 py-3 rounded-md shadow hover:bg-sky-700">Book a Consultation</a>
+          <a href="#services" className="inline-block border border-sky-600 text-sky-600 px-6 py-3 rounded-md">Explore Services</a>
+        </div>
+
+        <div className="mt-6 text-sm text-gray-500">Email: <a href={`mailto:${email}`} className="underline">{email}</a></div>
+      </div>
+
+      <div className="flex items-center justify-center">
+        {/* Replace the image path with your uploaded photo path */}
+        <img src="/assets/sreenath.jpg" alt="Sreenath M D" className="w-72 h-72 object-cover rounded-xl shadow-lg border" />
+      </div>
+    </section>
+
+    {/* ABOUT */}
+    <section id="about" className="mt-16 bg-white rounded-2xl p-8 shadow-sm">
+      <div className="md:flex items-center gap-8">
+        <div className="md:w-1/3">
+          <img src="/assets/sreenath.jpg" alt="Sreenath" className="w-full h-56 object-cover rounded-lg" />
+        </div>
+        <div className="md:w-2/3">
+          <h3 className="text-2xl font-bold">About Sreenath</h3>
+          <p className="mt-4 text-gray-700">I am Sreenath M D, an MBA in Finance with practical experience helping clients in tax planning, audit readiness and financial advisory. I combine rigorous financial analysis with a client-first approach to solve practical business problems.</p>
+
+          <div className="mt-4 grid sm:grid-cols-2 gap-4">
+            <div>
+              <h4 className="font-semibold">Specialisations</h4>
+              <ul className="text-gray-600 mt-2 space-y-1">
+                <li>• Tax planning & compliance</li>
+                <li>• Internal & statutory audit support</li>
+                <li>• Financial reporting & budgeting</li>
+              </ul>
+            </div>
+            <div>
+              <h4 className="font-semibold">Why work with me</h4>
+              <ul className="text-gray-600 mt-2 space-y-1">
+                <li>• Clear, practical advice tailored to your business</li>
+                <li>• Confidential and reliable service</li>
+                <li>• Focus on cost-effective solutions</li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="mt-6 flex gap-3">
+            <a href={linkedin} target="_blank" rel="noreferrer" className="underline">LinkedIn profile</a>
+            <a href={whatsapp} target="_blank" rel="noreferrer" className="underline">Message on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* SERVICES */}
+    <section id="services" className="mt-12">
+      <h3 className="text-2xl font-bold">Services</h3>
+      <p className="text-gray-600 mt-2">Comprehensive finance support focused on compliance, control and performance</p>
+
+      <div className="mt-6 grid md:grid-cols-3 gap-6">
+        <div className="bg-white p-6 rounded-lg shadow">
+          <h4 className="font-semibold">Tax Consulting</h4>
+          <p className="mt-2 text-sm text-gray-600">Personalised tax planning, return preparation, GST advisory and compliance support to minimise liabilities and avoid penalties.</p>
+        </div>
+
+        <div className="bg-white p-6 rounded-lg shadow">
+          <h4 className="font-semibold">Audit Support</h4>
+          <p className="mt-2 text-sm text-gray-600">End-to-end audit readiness, documentation support and liaison with auditors to ensure a smooth statutory audit process.</p>
+        </div>
+
+        <div className="bg-white p-6 rounded-lg shadow">
+          <h4 className="font-semibold">Financial Consulting</h4>
+          <p className="mt-2 text-sm text-gray-600">Financial analysis, budgeting, cashflow forecasting and strategic planning to help your business grow sustainably.</p>
+        </div>
+      </div>
+    </section>
+
+    {/* TESTIMONIALS */}
+    <section id="testimonials" className="mt-12">
+      <h3 className="text-2xl font-bold">Testimonials</h3>
+      <p className="text-gray-600 mt-2">Client feedback will appear here — add testimonials as you receive them.</p>
+
+      <div className="mt-6 grid md:grid-cols-2 gap-6">
+        <div className="bg-white p-6 rounded-lg shadow">
+          <p className="text-gray-700 italic">“Sreenath helped us clean up our books and made the audit process painless. Highly recommended.”</p>
+          <div className="mt-4 text-sm font-semibold">— Client Name, CEO</div>
+        </div>
+
+        <div className="bg-white p-6 rounded-lg shadow">
+          <p className="text-gray-700 italic">“Professional and practical advice that saved us time and taxes.”</p>
+          <div className="mt-4 text-sm font-semibold">— Client Name, Founder</div>
+        </div>
+      </div>
+    </section>
+
+    {/* CONTACT */}
+    <section id="contact" className="mt-12 bg-white rounded-2xl p-8 shadow-sm">
+      <h3 className="text-2xl font-bold">Contact</h3>
+      <p className="text-gray-600 mt-2">Send a message — I typically respond to enquiries within 24-48 hours.</p>
+
+      <div className="mt-6 grid md:grid-cols-2 gap-6">
+        <form onSubmit={handleContactSubmit} className="space-y-4">
+          <div>
+            <label className="block text-sm font-medium">Your name</label>
+            <input name="name" required className="mt-1 block w-full rounded-md border-gray-200 shadow-sm p-2" />
+          </div>
+
+          <div>
+            <label className="block text-sm font-medium">Your email</label>
+            <input name="email" type="email" required className="mt-1 block w-full rounded-md border-gray-200 shadow-sm p-2" />
+          </div>
+
+          <div>
+            <label className="block text-sm font-medium">Message</label>
+            <textarea name="message" rows={5} required className="mt-1 block w-full rounded-md border-gray-200 shadow-sm p-2"></textarea>
+          </div>
+
+          <div>
+            <button type="submit" className="bg-sky-600 text-white px-5 py-2 rounded-md">Send message</button>
+          </div>
+        </form>
+
+        <div className="space-y-4">
+          <div className="bg-gray-50 p-4 rounded-lg">
+            <h4 className="font-semibold">Email</h4>
+            <a href={`mailto:${email}`} className="block mt-1 underline">{email}</a>
+          </div>
+
+          <div className="bg-gray-50 p-4 rounded-lg">
+            <h4 className="font-semibold">WhatsApp</h4>
+            <a href={whatsapp} target="_blank" rel="noreferrer" className="block mt-1 underline">Message on WhatsApp</a>
+          </div>
+
+          <div className="bg-gray-50 p-4 rounded-lg">
+            <h4 className="font-semibold">LinkedIn</h4>
+            <a href={linkedin} target="_blank" rel="noreferrer" className="block mt-1 underline">Visit my LinkedIn</a>
+          </div>
+
+          <div className="bg-gray-50 p-4 rounded-lg">
+            <h4 className="font-semibold">Location</h4>
+            <p className="mt-1 text-sm text-gray-600">Serving clients across India — remote & on-site engagements available.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer className="mt-12 text-center text-sm text-gray-500">
+      © {new Date().getFullYear()} Sreenath M D — Finance Consultant. All rights reserved.
+    </footer>
+  </main>
+</div>
+
+); }
+
